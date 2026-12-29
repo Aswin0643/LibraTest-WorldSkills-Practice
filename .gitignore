@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/*.db
+data/uploads/*
+!data/uploads/.gitkeep
+submission/*/jmeter/results/*.jtl
+submission/*/jmeter/reports/*
+.env
+
+# Keep examiner-only marking guidance out of this public candidate repository.
+/examiner/

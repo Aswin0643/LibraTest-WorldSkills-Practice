@@ -1,0 +1,2 @@
+TestCaseID,RequirementID,Scenario,Preconditions,TestData,Steps,ExpectedResult,ActualResult,Status,DefectID
+TC-001,REQ-001,Valid administrator login,Application available,Valid admin credentials,Enter credentials and sign in,Access token returned,,,,

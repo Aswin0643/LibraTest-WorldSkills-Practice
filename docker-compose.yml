@@ -1,0 +1,6 @@
+services:
+  libratest:
+    build: .
+    ports: ["8000:8000"]
+    volumes: ["./data:/srv/libratest/data"]
+    restart: unless-stopped

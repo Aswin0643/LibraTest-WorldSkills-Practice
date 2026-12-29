@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: libratest-worldskills-practice
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    disk:
+      name: libratest-data
+      mountPath: /srv/libratest/data
+      sizeGB: 1
